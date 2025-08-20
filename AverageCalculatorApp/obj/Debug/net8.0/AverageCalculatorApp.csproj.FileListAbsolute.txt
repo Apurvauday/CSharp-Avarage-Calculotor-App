@@ -1,0 +1,14 @@
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\bin\Debug\net8.0\AverageCalculatorApp.exe
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\bin\Debug\net8.0\AverageCalculatorApp.deps.json
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\bin\Debug\net8.0\AverageCalculatorApp.runtimeconfig.json
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\bin\Debug\net8.0\AverageCalculatorApp.dll
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\bin\Debug\net8.0\AverageCalculatorApp.pdb
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\obj\Debug\net8.0\AverageCalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\obj\Debug\net8.0\AverageCalculatorApp.AssemblyInfoInputs.cache
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\obj\Debug\net8.0\AverageCalculatorApp.AssemblyInfo.cs
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\obj\Debug\net8.0\AverageCalculatorApp.csproj.CoreCompileInputs.cache
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\obj\Debug\net8.0\AverageCalculatorApp.dll
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\obj\Debug\net8.0\refint\AverageCalculatorApp.dll
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\obj\Debug\net8.0\AverageCalculatorApp.pdb
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\obj\Debug\net8.0\AverageCalculatorApp.genruntimeconfig.cache
+D:\C# projects\AverageCalculatorApp\AverageCalculatorApp\obj\Debug\net8.0\ref\AverageCalculatorApp.dll
